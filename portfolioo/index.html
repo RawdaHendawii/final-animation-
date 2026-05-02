@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+     <!-- <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> -->
+
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- done responsive-->
+<div class="section-1">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">AS.</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="border-color: rgba(98,137,175,0.5);">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="nav-list navbar-nav ms-auto">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="home-first">
+    <p class="startPortfolio">Welcome to my portfolio</p>  
+    <h1 class="secont-title">I’m <span class="customColor">Abdallah Shaloo</span></h1>
+    <h2 class="third-title">Senior software engineer 
+      <span class="diff-color">& UI Design Lead</span>
+    </h2>  
+    
+    <p class="fourth-title">
+      Crafting innovative digital experiences with cutting-edge technology, passionate about building futuristic interfaces and scalable systems.
+    </p>  
+
+    <div class="button-of-firstsec">
+      <button class="btn btnFirstPage">View My Work</button>
+      <button class="btn gradient-border">Get In Touch</button>
+    </div>  
+
+    <div class="social-icons space">
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#"><i class="fa-regular fa-envelope"></i></a>
+    </div>
+
+    <div class="scroll-container">
+      <h4 class="scroll-text">SCROLL</h4>
+      <button class="scrollCustom" id="scrollBtn">
+        <div class="circle-of-scroll"></div>
+      </button>
+    </div>
+  </section>
+</div>
+<!-- done responsive , animation done -->
+ <!-- في خط غريب ظهر فجاه  -->
+<section class="section-2 position-relative overflow-hidden py-5" id="about">
+  <div class="bg-circle d-none d-md-block"></div> 
+  <div class="container position-relative z-2">
+
+    <div class="text-center mb-5">
+      <p class="about-label">About Me</p>
+      <h2 class="main-title">
+        Turning Vision Into 
+        <span class="gradient-text">Reality</span>
+      </h2>
+      <p class="sub-text">
+        A passionate engineer with a unique blend of technical expertise and design sensibility
+      </p>
+    </div>
+
+    <div class="row g-4 align-items-stretch justify-content-center">
+
+      <div class="col-lg-6 d-flex justify-content-center justify-content-lg-start">
+        <div class="main-card p-4 h-100">
+          <div class="d-flex align-items-center mb-3">
+            <span class="blue-line"></span>
+            <h5 class="ms-3 text-white mb-0 ttt">My Journey</h5>
+          </div>
+
+          <p class="card-text">
+            With over 6 years of experience in software development, I’ve evolved from a curious coder to a technical leader shaping the future of digital experiences. 
+            <br><br>
+            My expertise spans the full spectrum of modern web development, from crafting pixel-perfect interfaces with React and Typescript to architecting robust backend systems. 
+            <br><br>
+            As a UI Design Lead , I bridge the gap between design and development, ensuring every product I touch is both beautiful and functional.
+          </p>
+
+          <hr class="custmhrclr">
+
+          <div class="stats d-flex justify-content-between text-center">
+            <div>
+              <h3>6+</h3>
+              <span>Years</span>
+            </div>
+            <div>
+              <h3>50+</h3>
+              <span>Projects</span>
+            </div>
+            <div>
+              <h3>20+</h3>
+              <span>Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex flex-column gap-4 align-items-center align-items-lg-start">
+        <div class="small-card p-4">
+          <div class="icon-box iconcusst">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h6>Clean Code</h6>
+          <p>Writing maintainable, scalable code</p>
+        </div>
+
+        <div class="small-card p-4">
+          <div class="icon-box">
+            <i class="fa-solid fa-paintbrush"></i>
+          </div>
+          <h6>UI Excellence</h6>
+          <p>Creating stunning interfaces</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex flex-column gap-4 r-card align-items-center align-items-lg-start">
+        <div class="small-card p-4">
+          <div class="icon-box">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h6>Innovation</h6>
+          <p>Pushing boundaries with tech</p>
+        </div>
+
+        <div class="small-card p-4">
+          <div class="icon-box">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h6>Leadership</h6>
+          <p>Mentoring teams and driving excellence</p>
+        </div>
+      </div>
+
+      <div class="col-lg-6 offset-lg-6 careercard-mt d-flex justify-content-center justify-content-lg-start">
+        <div class="career-card p-4">
+          <div class="d-flex align-items-center b-cust">
+            <span class="purple-line"></span>
+            <h6 class="ms-3 text-white mb-0">Career Timeline</h6>
+          </div>
+
+          <ul class="timeline">
+            <li>
+              <span class="year">2024</span>
+              <span class="dot"></span>
+              <span class="desc">UI Design Lead – Leading innovation</span>
+            </li>
+            <li>
+              <span class="year">2022</span>
+              <span class="dot"></span>
+              <span class="desc">Senior Software Engineer – Scalable systems</span>
+            </li>
+            <li>
+              <span class="year">2020</span>
+              <span class="dot"></span>
+              <span class="desc">Full-Stack Developer – End-to-End</span>
+            </li>
+            <li>
+              <span class="year">2019</span>
+              <span class="dot"></span>
+              <span class="desc">Frontend Developer – Started journey</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- done responsive الفلتر مش راضي يشتغل وبار النسب-->
+<div class="section-3" id="skills">
+  <section class="skills-section">
+    <div class="container">
+
+      <div class="text-center mb-5 header-of-skills">
+        <span class="section-label">My Expertise</span>
+        <h1 class="main-title">
+          Skills & <span class="gradient-text">Technologies</span>
+        </h1>
+        <p class="subtitle-of-skills">
+          A comprehensive toolkit built over years of hands-on experience
+        </p>
+      </div>
+
+      <div class="tech-pills d-flex flex-wrap justify-content-center gap-3 mb-5">
+        <span class="pill filter-skill active" data-filter="all" style="cursor:pointer">All</span>
+        <span class="pill filter-skill" data-filter="React">React</span>
+        <span class="pill filter-skill" data-filter="TypeScript">TypeScript</span>
+        <span class="pill filter-skill" data-filter="Node.js">Node.js</span>
+        <span class="pill filter-skill" data-filter="Python">Python</span>
+        <span class="pill filter-skill" data-filter="PostgreSQL">PostgreSQL</span>
+        <span class="pill filter-skill" data-filter="Docker">Docker</span>
+        <span class="pill filter-skill" data-filter="AWS">AWS</span>
+        <span class="pill filter-skill" data-filter="Figma">Figma</span>
+        <span class="pill filter-skill" data-filter="Git">Git</span>
+        <span class="pill filter-skill" data-filter="GraphQL">GraphQL</span>
+      </div>
+
+      <div class="row g-4 justify-content-center" id="skills-container"> 
+        
+        <div class="col-xl-3 col-lg-4 col-md-6 d-flex justify-content-center skill-group-card">
+          <div class="glass-card">
+            <div class="d-inline-flex align-items-center mb-3">
+               <span class="line-next-txt"></span>
+               <h4 class="card-title-ofSkills mb-0">Frontend</h4>
+            </div>
+            <div class="skill-item" data-skill="React">
+              <span>React</span><span class="percentage">95%</span>
+              <div class="progress">
+                <div data-width="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="TypeScript">
+              <span>TypeScript</span><span class="percentage">92%</span>
+              <div class="progress">
+                <div data-width="92%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Next.js">
+              <span>Next.js</span><span class="percentage">88%</span>
+              <div class="progress">
+                <div data-width="88%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Vue.js">
+              <span>Vue.js</span><span class="percentage">75%</span>
+              <div class="progress">
+                <div data-width="75%"></div>
+            </div>
+            </div>
+            <div class="skill-item" data-skill="Tailwind CSS">
+              <span>Tailwind CSS</span><span class="percentage">95%</span>
+              <div class="progress">
+                <div data-width="95%"></div>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-4 col-md-6 d-flex justify-content-center skill-group-card">
+          <div class="glass-card">
+            <div class="d-inline-flex align-items-center mb-3">
+               <span class="line-next-txt"></span>
+               <h4 class="card-title-ofSkills mb-0">Backend</h4>
+            </div>
+            <div class="skill-item" data-skill="Node.js">
+              <span>Node.js</span><span class="percentage">88%</span>
+              <div class="progress">
+                <div data-width="88%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Python">
+              <span>Python</span><span class="percentage">82%</span>
+              <div class="progress">
+                <div data-width="82%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="PostgreSQL">
+              <span>PostgreSQL</span><span class="percentage">85%</span>
+              <div class="progress">
+                <div data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="GraphQL">
+              <span>GraphQL</span><span class="percentage">80%</span>
+              <div class="progress">
+                <div data-width="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="REST APIs">
+              <span>REST APIs</span><span class="percentage">92%</span>
+              <div class="progress">
+                <div data-width="92%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-4 col-md-6 d-flex justify-content-center skill-group-card">
+          <div class="glass-card">
+            <div class="d-inline-flex align-items-center mb-3">
+               <span class="line-next-txt"></span>
+               <h4 class="card-title-ofSkills mb-0">Design</h4>
+            </div>
+            <div class="skill-item" data-skill="Figma">
+              <span>Figma</span><span class="percentage">90%</span>
+              <div class="progress">
+                <div data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="UI / UX">
+              <span>UI / UX</span><span class="percentage">88%</span>
+              <div class="progress">
+                <div data-width="88%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Design System">
+              <span>Design System</span><span class="percentage">92%</span>
+              <div class="progress">
+                <div data-width="92%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Prototyping">
+              <span>Prototyping</span><span class="percentage">85%</span>
+              <div class="progress">
+                <div data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Motion Design">
+              <span>Motion Design</span><span class="percentage">78%</span>
+              <div class="progress">
+                <div data-width="78%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-4 col-md-6 d-flex justify-content-center skill-group-card">
+          <div class="glass-card">
+            <div class="d-inline-flex align-items-center mb-3">
+               <span class="line-next-txtdev"></span>
+               <h4 class="card-title-ofSkills mb-0">DevOps</h4>
+            </div>
+            <div class="skill-item" data-skill="Git">
+              <span>Git</span><span class="percentage">95%</span>
+              <div class="progress">
+                <div data-width="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Docker">
+              <span>Docker</span><span class="percentage">92%</span>
+              <div class="progress">
+                <div data-width="92%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="AWS">
+              <span>AWS</span><span class="percentage">78%</span>
+              <div class="progress">
+                <div data-width="78%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="CI / CD">
+              <span>CI / CD</span><span class="percentage">85%</span>
+              <div class="progress">
+                <div data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item" data-skill="Testing">
+              <span>Testing</span><span class="percentage">88%</span>
+              <div class="progress">
+                <div data-width="88%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- done responsive الفلتر معلق -->
+<div class="section-4" id="projects">
+
+<section class="projects-section py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <p class="sub-title">My Work</p>
+      <h2 class="main-title">
+        Featured <span>Projects</span>
+      </h2>
+      <p class="description-ofProjects">
+        A collection of projects that showcase my skills and passion for building
+      </p>
+    </div>
+
+    <div class="text-center mb-5">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="frontend">frontend</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+      <button class="filter-btn" data-filter="mobile">Mobile</button>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-4 project-card" data-category="backend">
+        <div class="project-box">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3" class="img-fluid" />
+          <div class="p-4">
+            <h5>E-Commerce Platform</h5>
+            <p>A full-featured e-commerce solution with real-time inventory, AI recommendation, and seamless ...</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+              <span>Stripe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 project-card" data-category="frontend">
+        <div class="project-box">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" class="img-fluid" />
+          <div class="p-4">
+            <h5>Design System library</h5>
+            <p>Comprehensive component library with 50+ components, accessibility-first and dark mode ...</p>
+            <div class="tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Storybook</span>
+              <span>Tailwind</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 project-card" data-category="backend">
+        <div class="project-box">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" class="img-fluid" />
+          <div class="p-4">
+            <h5>Analytics Dashboard</h5>
+            <p>Real-time data visualization platform with customizable widgets and AI-powered insights.</p>
+            <div class="tags">
+              <span>Next.js</span>
+              <span>D3.js</span>
+              <span>Python</span>
+              <span>ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 project-card" data-category="mobile">
+        <div class="project-box">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" class="img-fluid" />
+          <div class="p-4">
+            <h5>Mobile Banking App</h5>
+            <p>Secure fintech application with biometric auth, real-time transactions, and investment tracking.</p>
+            <div class="tags">
+              <span>React Native</span>
+              <span>Node.js</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 project-card" data-category="backend">
+        <div class="project-box">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" class="img-fluid" />
+          <div class="p-4">
+            <h5>AI Content Generator</h5>
+            <p>GPT-powered content creation tool with templates, SEO optimization, and multi-language support.</p>
+            <div class="tags">
+              <span>Next.js</span>
+              <span>openAI</span>
+              <span>Prisma</span>
+              <span>tRPC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 project-card" data-category="frontend">
+        <div class="project-box">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="img-fluid" />
+          <div class="p-4">
+            <h5>Portfolio Website</h5>
+            <p>Immersive 3D portfolio with glassmorphism design, smooth animations, and dark mode.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Three.js</span>
+              <span>Framer Motion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</div>
+<!-- done responsive في ماكل في اللاين اللي ف النص-->
+<div class="section-5" id="journey">
+<section class="experience-section">
+  <div class="container">
+
+    <div class="text-center section-header">
+      <span class="journey">My Journey</span>
+      <h2>Work <span>Experience</span></h2>
+      <p>A collection of projects that showcase my skills and passion for building</p>
+    </div>
+
+    <div class="timeline">
+      
+      <div class="mobile-line d-lg-none"></div>
+
+      <div class="timeline-item left">
+        <div class="card-box">
+          <div class="d-flex justify-content-between align-items-start title-row">
+            <h5>UI Design Lead & Senior Software Engineer</h5>
+          </div>
+
+          <div class="company">
+            <span class="f-company">Tech Innovations Inc. </span>
+            <span class="s-company">• San Francisco, CA</span>
+            <span class="date">2022 - Present</span>
+          </div>
+
+          <p>
+            Leading the UI/UX team in developing cutting-edge design systems and frontend architecture.
+            Mentoring junior developers and driving innovation in user experience.
+          </p>
+
+          <ul>
+            <li>UI Designed Lead - Leading innovation in frontend</li>
+            <li>Build and maintained a design system used across 5 products</li>
+            <li>Reduced page load times by 60% through performance optimization</li>
+            <li>Mentored team of 8 developers in modern React practices</li>
+          </ul>
+
+          <div class="tags">
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Figma</span>
+            <span>Next.js</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="card-box">
+          <div class="d-flex justify-content-between align-items-start title-row">
+            <h5>Senior Frontend Developer</h5>
+          </div>
+
+          <div class="company">
+            <span class="f-company">Digital Solution Co. </span>
+            <span class="s-company">• New York, NY</span>
+            <span class="date">2020 - 2022</span>
+          </div>
+
+          <p>
+            Developed scalable frontend solutions for enterprise clients.
+            Collaborated closely with design teams to implement pixel-perfect interfaces.
+          </p>
+
+          <ul>
+            <li>Architected micro-frontend solution serving 1M+ users</li>
+            <li>Implemented real-time collaboration features using WebSockets</li>
+            <li>Created automated testing pipeline reducing bugs by 40%</li>
+            <li>Led migration from legacy jQuery to React ecosystem</li>
+          </ul>
+
+          <div class="tags">
+            <span>React</span>
+            <span>Vue.js</span>
+            <span>Node.js</span>
+            <span>AWS</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="card-box">
+          <div class="d-flex justify-content-between align-items-start title-row">
+            <h5>Full Stack Developer</h5>
+          </div>
+
+          <div class="company">
+            <span class="f-company">Startup Hub</span>
+            <span class="s-company">• Austin, TX</span>
+            <span class="date">2019 - 2020</span>
+          </div>
+
+          <p>
+            Built end-to-end solutions for early-stage startups,
+            wore multiple hats from design to deployment in fast-paced environments.
+          </p>
+
+          <ul>
+            <li>Developed MVP that secured $2M in seed funding</li>
+            <li>Built payment integration processing $500k monthly</li>
+            <li>Designed and implemented RESTful APIs used by mobile apps</li>
+            <li>Established CI/CD pipelines for automated deployments</li>
+          </ul>
+
+          <div class="tags">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Docker</span>
+            <span>Stripe</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="card-box">
+          <div class="d-flex justify-content-between align-items-start title-row">
+            <h5>UI Design Lead & Senior Software Engineer </h5>
+          </div>
+
+          <div class="company">
+            <span class="f-company">Tech Innovations Inc. </span>
+            <span class="s-company">San Fransisco ,CA</span>
+            <span class="date">2022 - Present</span>
+          </div>
+
+          <p>
+            Leading the UI/UX team in developing cutting-edge design systems and frontend architecture. Mentoring  junior developers and driving innovation in user experience .
+          </p>
+
+          <ul>
+            <li>UI Designed Lead - Leading innovation in frontend</li>
+            <li>Build and maintained a design system used across 5 products  </li>
+            <li>Reduced page load times by 60% through performance optimization.</li>
+            <li>Mentored team of 8 developers in modern React practices.</li>
+          </ul>
+
+          <div class="tags">
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Figma </span>
+            <span>Next.js</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</div>
+<!-- done responsive-->
+<div class="section-6" id="contact">
+<section class="contact-section d-flex align-items-center">
+    <div class="container">
+
+        <div class="text-center section-header">
+            <p class="mini-title">
+                <i class="fa-regular fa-comment-dots"></i> Get In Touch
+            </p>
+            <h1 class="main-title">
+                Let’s Work <span>Together</span>
+            </h1>
+            <p class="sub-text">
+                Have a project in mind? I’d love to hear from you. Send me a message and let’s
+                creating something amazing
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-lg-5 d-flex flex-column align-items-center align-items-lg-start">
+                <div class="info-card">
+                  <div class="d-flex align-items-center mb-4">
+                    <span class="blue-line"></span>
+                     <h5 class="card-title ms-3 text-white mb-0 ttt">
+                      Content Information
+                    </h5>
+                  </div>
+
+                    <div class="info-item">
+                        <div class="icon-box">
+                          <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div>
+                            <small>Email</small>
+                            <p>hello@abdallahshaloo.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box">
+                          <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="cstm-txtt">
+                            <small>Phone</small>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <small>Location</small>
+                            <p>San Francisco, CA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card-avilable">
+                   <div class="available-box">
+                        <span class="dot"></span>
+                        <div class="available-content">
+                            <h6>Available for new projects</h6>
+                            <p>Currently accepting freelance work and full-time opportunities.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 d-flex justify-content-center">
+                <div class="form-card">
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label>Your Name</label>
+                                <input type="text" class="form-control custom-input" placeholder="John Deo">
+                            </div>
+                            <div class="col-md-6">
+                                <label>Your Email</label>
+                                <input type="email" class="form-control custom-input" placeholder="John@example.com">
+                            </div>
+                        </div>
+
+                        <div class="mt-3">
+                            <label>Subject</label>
+                            <input type="text" class="form-control custom-input" placeholder="Project Inquiry">
+                        </div>
+
+                        <div class="mt-3">
+                            <label>Message</label>
+                            <textarea class="form-control custom-input" rows="5"
+                                placeholder="Tell Me About Your Project..."></textarea>
+                        </div>
+
+                        <button type="submit" class="send-btn mt-4">
+                            <i class="fa-regular fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+</div>
+<!-- done responsive-->
+<div class="section-7">
+
+<footer class="portfolio-footer">
+  <div class="container">
+    <div class="row footer-top">
+      <div class="col-lg-5 mb-5 mb-lg-0 text-center text-lg-start d-flex flex-column align-items-center align-items-lg-start">
+        <h2 class="logo">AS.</h2>
+        <p class="description">
+          Senior Software Engineer & UI Design Lead <br>
+          Building futuristic digital experience with passion <br>
+          and precision.
+        </p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-3 mb-5 mb-lg-0 d-flex flex-column align-items-center align-items-lg-start">
+         <div class="d-flex align-items-center mb-3">
+            <span class="blue-line-footer"></span>
+            <h6 class="footer-title ms-3 text-white mb-0 ttt">Quick Links</h6>
+          </div>
+       
+        <ul class="footer-links text-center text-lg-start">
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 d-flex flex-column align-items-center align-items-lg-start">
+        <div class="d-flex align-items-center mb-3">
+            <span class="blue-line-footer"></span>
+            <h6 class="footer-title ms-3 text-white mb-0 ttt">Get In Touch</h6>
+          </div>
+        <p class="contact-info text-center text-lg-start">hello@abdallahshaloo.com</p>
+        <p class="contact-info text-center text-lg-start">San Francisco, CA.</p>
+
+        <div class="available">
+          <span class="dot"></span>
+          <span>Available for projects</span>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="footer-bottom d-flex justify-content-between align-items-center flex-wrap gap-3">
+      <p class="copyright mb-0 text-center text-md-start w-100 w-md-auto">
+        © 2026 Abdallah Shaloo. Built With 
+        <span class="heart"><i class="fa-solid fa-heart"></i></span> 
+        and passion.
+      </p>
+
+      <button class="back-to-top mx-auto mx-md-0" id="backToTop">
+        Back to up <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </div>
+
+  </div>
+</footer>
+</div>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/script.js"></script>
+<script>
+    feather.replace()
+  </script>
+</body>
+</html>
+
+
+
+
+
